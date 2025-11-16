@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: #00A205;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 90px;
+    border-bottom: 1px solid black;
+
+}
+header .action-btns{
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    
+
+}
